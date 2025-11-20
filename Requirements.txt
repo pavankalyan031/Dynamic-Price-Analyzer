@@ -1,0 +1,15 @@
+1. Hello guys I am Vairagade Pavan Kalyan and I build a machine learning model 
+   that help us to predict the dynamic pricing based on the different factors.
+
+2. First we need to install the necessary libraries for this :
+   ---> Command: pip install library_name
+   eg: pip install streamlit (like this)
+
+   so, necessary libraries are: 
+       ===> a. streamlit
+       ===> b. pandas
+       ===> c. scikit-learn 
+       ===> d. matplotlib
+       ===> e. seaborn
+
+3. command to run the dynamic pricing model: ====> python -m streamlit run dynamic_pricing.py
